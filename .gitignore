@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+web/dist/
+web/.env.local
+.env
+supabase/.temp/
+supabase/.branches/

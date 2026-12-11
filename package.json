@@ -1,0 +1,27 @@
+{
+  "name": "nardy",
+  "private": true,
+  "type": "module",
+  "description": "Длинные нарды: веб-приложение (PWA) для iPhone, сервер и движок правил",
+  "scripts": {
+    "dev": "vite web --host",
+    "build": "vite build web",
+    "preview": "vite preview web --host",
+    "test": "node --test --experimental-strip-types \"tests/**/*.test.ts\"",
+    "typecheck": "tsc -p . && tsc -p web"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "@electric-sql/pglite-socket": "^0.3.3",
+    "@preact/preset-vite": "^2.10.6",
+    "@types/node": "^22.20.8",
+    "deno": "^2.9.9",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.2"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "preact": "^10.29.8"
+  }
+}
